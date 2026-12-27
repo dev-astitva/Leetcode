@@ -83,6 +83,7 @@
 | [2326-spiral-matrix-iv](https://github.com/dev-astitva/Leetcode/tree/main/Python3/Medium/2326-spiral-matrix-iv/) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/dev-astitva/Leetcode/tree/main/Python3/Easy/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/dev-astitva/Leetcode/tree/main/Python3/Easy/3498-reverse-degree-of-a-string/) | Easy |
+| [3894-traffic-signal-color](https://github.com/dev-astitva/Leetcode/tree/main/Python3/Easy/3894-traffic-signal-color/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -114,6 +115,7 @@
 | [3870-count-commas-in-range](https://github.com/dev-astitva/Leetcode/tree/main/Python3/Easy/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/dev-astitva/Leetcode/tree/main/Python3/Medium/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/dev-astitva/Leetcode/tree/main/Python3/Easy/3875-construct-uniform-parity-array-i/) | Easy |
+| [3894-traffic-signal-color](https://github.com/dev-astitva/Leetcode/tree/main/Python3/Easy/3894-traffic-signal-color/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -183,6 +185,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/dev-astitva/Leetcode/tree/main/Python3/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/dev-astitva/Leetcode/tree/main/Python3/Easy/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/dev-astitva/Leetcode/tree/main/Python3/Easy/3498-reverse-degree-of-a-string/) | Easy |
+| [3894-traffic-signal-color](https://github.com/dev-astitva/Leetcode/tree/main/Python3/Easy/3894-traffic-signal-color/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
